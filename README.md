@@ -1,6 +1,6 @@
 # AGES
 
-The place for a game engine written in [Tsootr](https://github.com/tsootr/lang/blob/main/README.md). Nothing is here yet: the language comes first ([plan](https://github.com/tsootr/bootstrap/blob/main/docs/internals/plans/core-self-hosting-os.md)).
+The place for a game engine written in [Tsootr](https://github.com/tsootr/tsootr/blob/main/README.md). Nothing is here yet: the language comes first ([plan](https://github.com/tsootr/bootstrap/blob/main/docs/internals/plans/core-self-hosting-os.md)).
 
 ## Licence
 
